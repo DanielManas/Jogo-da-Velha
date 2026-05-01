@@ -1,4 +1,3 @@
-
 print("Bem vindo ao jogo da velha!!")
 print("Escolha o numero de 1 a 9 e assim será o jogo")
 print("A tabela é organizada assim: ")
